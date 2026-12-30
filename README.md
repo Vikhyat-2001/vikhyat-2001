@@ -1,6 +1,6 @@
 # Vikhyat Raghumanda
 
-Data analyst and analytics engineer. I build data pipelines, test what they produce, and turn the results into something people can use. I have worked with healthcare and logistics data.
+Data and AI analytics engineer specializing in automation and orchestration. I design data pipelines, AI tools and automated workflows, and deliver forecasting, reporting and applications built on them.
 
 **Open to data analyst and analytics engineer roles.** [LinkedIn](https://www.linkedin.com/in/vikhyat-raghumanda/) · [Email](mailto:vikhyatraghumanda2001@gmail.com)
 
